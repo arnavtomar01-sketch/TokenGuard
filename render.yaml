@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: token-guard
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: ETH_RPC
+        value: ''
